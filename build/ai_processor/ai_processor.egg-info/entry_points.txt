@@ -1,0 +1,3 @@
+[console_scripts]
+model_node = ai_processor.model_node:main
+

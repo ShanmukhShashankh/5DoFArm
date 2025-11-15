@@ -1,0 +1,21 @@
+[1.033s] Invoking command in '/mnt/BambooCopter/Work/5DofArm/implementation/src/simple_ui': DEBUGINFOD_URLS=https://debuginfod.archlinux.org PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/mnt/BambooCopter/Work/5DofArm/implementation/build/simple_ui/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/BambooCopter/Work/5DofArm/implementation/install/simple_ui/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/simple_ui build --build-base /mnt/BambooCopter/Work/5DofArm/implementation/build/simple_ui/build install --record /mnt/BambooCopter/Work/5DofArm/implementation/build/simple_ui/install.log --single-version-externally-managed install_data
+[1.281s] running egg_info
+[1.282s] writing ../../build/simple_ui/simple_ui.egg-info/PKG-INFO
+[1.282s] writing dependency_links to ../../build/simple_ui/simple_ui.egg-info/dependency_links.txt
+[1.283s] writing entry points to ../../build/simple_ui/simple_ui.egg-info/entry_points.txt
+[1.283s] writing requirements to ../../build/simple_ui/simple_ui.egg-info/requires.txt
+[1.283s] writing top-level names to ../../build/simple_ui/simple_ui.egg-info/top_level.txt
+[1.285s] reading manifest file '../../build/simple_ui/simple_ui.egg-info/SOURCES.txt'
+[1.288s] writing manifest file '../../build/simple_ui/simple_ui.egg-info/SOURCES.txt'
+[1.288s] running build
+[1.289s] running build_py
+[1.289s] running install
+[1.290s] running install_lib
+[1.293s] running install_data
+[1.294s] running install_egg_info
+[1.295s] removing '/mnt/BambooCopter/Work/5DofArm/implementation/install/simple_ui/lib/python3.10/site-packages/simple_ui-0.0.0-py3.10.egg-info' (and everything under it)
+[1.296s] Copying ../../build/simple_ui/simple_ui.egg-info to /mnt/BambooCopter/Work/5DofArm/implementation/install/simple_ui/lib/python3.10/site-packages/simple_ui-0.0.0-py3.10.egg-info
+[1.302s] running install_scripts
+[1.323s] Installing ui_node script to /mnt/BambooCopter/Work/5DofArm/implementation/install/simple_ui/lib/simple_ui
+[1.324s] writing list of installed files to '/mnt/BambooCopter/Work/5DofArm/implementation/build/simple_ui/install.log'
+[1.346s] Invoked command in '/mnt/BambooCopter/Work/5DofArm/implementation/src/simple_ui' returned '0': DEBUGINFOD_URLS=https://debuginfod.archlinux.org PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/mnt/BambooCopter/Work/5DofArm/implementation/build/simple_ui/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/BambooCopter/Work/5DofArm/implementation/install/simple_ui/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/simple_ui build --build-base /mnt/BambooCopter/Work/5DofArm/implementation/build/simple_ui/build install --record /mnt/BambooCopter/Work/5DofArm/implementation/build/simple_ui/install.log --single-version-externally-managed install_data

@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/ai_processor/ai_processor.egg-info
+writing ../../build/ai_processor/ai_processor.egg-info/PKG-INFO
+writing dependency_links to ../../build/ai_processor/ai_processor.egg-info/dependency_links.txt
+writing entry points to ../../build/ai_processor/ai_processor.egg-info/entry_points.txt
+writing requirements to ../../build/ai_processor/ai_processor.egg-info/requires.txt
+writing top-level names to ../../build/ai_processor/ai_processor.egg-info/top_level.txt
+writing manifest file '../../build/ai_processor/ai_processor.egg-info/SOURCES.txt'
+reading manifest file '../../build/ai_processor/ai_processor.egg-info/SOURCES.txt'
+writing manifest file '../../build/ai_processor/ai_processor.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /mnt/BambooCopter/Work/5DofArm/implementation/build/ai_processor/build
+creating /mnt/BambooCopter/Work/5DofArm/implementation/build/ai_processor/build/lib
+creating /mnt/BambooCopter/Work/5DofArm/implementation/build/ai_processor/build/lib/ai_processor
+copying ai_processor/model_node.py -> /mnt/BambooCopter/Work/5DofArm/implementation/build/ai_processor/build/lib/ai_processor
+copying ai_processor/__init__.py -> /mnt/BambooCopter/Work/5DofArm/implementation/build/ai_processor/build/lib/ai_processor
+running install
+running install_lib
+creating /mnt/BambooCopter/Work/5DofArm/implementation/install/ai_processor/lib/python3.10/site-packages/ai_processor
+copying /mnt/BambooCopter/Work/5DofArm/implementation/build/ai_processor/build/lib/ai_processor/model_node.py -> /mnt/BambooCopter/Work/5DofArm/implementation/install/ai_processor/lib/python3.10/site-packages/ai_processor
+copying /mnt/BambooCopter/Work/5DofArm/implementation/build/ai_processor/build/lib/ai_processor/__init__.py -> /mnt/BambooCopter/Work/5DofArm/implementation/install/ai_processor/lib/python3.10/site-packages/ai_processor
+byte-compiling /mnt/BambooCopter/Work/5DofArm/implementation/install/ai_processor/lib/python3.10/site-packages/ai_processor/model_node.py to model_node.cpython-310.pyc
+byte-compiling /mnt/BambooCopter/Work/5DofArm/implementation/install/ai_processor/lib/python3.10/site-packages/ai_processor/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /mnt/BambooCopter/Work/5DofArm/implementation/install/ai_processor/share/ament_index
+creating /mnt/BambooCopter/Work/5DofArm/implementation/install/ai_processor/share/ament_index/resource_index
+creating /mnt/BambooCopter/Work/5DofArm/implementation/install/ai_processor/share/ament_index/resource_index/packages
+copying resource/ai_processor -> /mnt/BambooCopter/Work/5DofArm/implementation/install/ai_processor/share/ament_index/resource_index/packages
+copying package.xml -> /mnt/BambooCopter/Work/5DofArm/implementation/install/ai_processor/share/ai_processor
+running install_egg_info
+Copying ../../build/ai_processor/ai_processor.egg-info to /mnt/BambooCopter/Work/5DofArm/implementation/install/ai_processor/lib/python3.10/site-packages/ai_processor-0.0.0-py3.10.egg-info
+running install_scripts
+Installing model_node script to /mnt/BambooCopter/Work/5DofArm/implementation/install/ai_processor/lib/ai_processor
+writing list of installed files to '/mnt/BambooCopter/Work/5DofArm/implementation/build/ai_processor/install.log'

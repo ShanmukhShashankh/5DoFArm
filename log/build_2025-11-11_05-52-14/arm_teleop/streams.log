@@ -1,0 +1,24 @@
+[1.032s] Invoking command in '/mnt/BambooCopter/Work/5DofArm/implementation/src/arm_teleop': DEBUGINFOD_URLS=https://debuginfod.archlinux.org PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/mnt/BambooCopter/Work/5DofArm/implementation/build/arm_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/BambooCopter/Work/5DofArm/implementation/install/arm_teleop/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/arm_teleop build --build-base /mnt/BambooCopter/Work/5DofArm/implementation/build/arm_teleop/build install --record /mnt/BambooCopter/Work/5DofArm/implementation/build/arm_teleop/install.log --single-version-externally-managed install_data
+[1.267s] running egg_info
+[1.268s] writing ../../build/arm_teleop/arm_teleop.egg-info/PKG-INFO
+[1.268s] writing dependency_links to ../../build/arm_teleop/arm_teleop.egg-info/dependency_links.txt
+[1.268s] writing entry points to ../../build/arm_teleop/arm_teleop.egg-info/entry_points.txt
+[1.269s] writing requirements to ../../build/arm_teleop/arm_teleop.egg-info/requires.txt
+[1.269s] writing top-level names to ../../build/arm_teleop/arm_teleop.egg-info/top_level.txt
+[1.271s] reading manifest file '../../build/arm_teleop/arm_teleop.egg-info/SOURCES.txt'
+[1.273s] writing manifest file '../../build/arm_teleop/arm_teleop.egg-info/SOURCES.txt'
+[1.273s] running build
+[1.273s] running build_py
+[1.274s] copying arm_teleop/teleop_node.py -> /mnt/BambooCopter/Work/5DofArm/implementation/build/arm_teleop/build/lib/arm_teleop
+[1.275s] running install
+[1.275s] running install_lib
+[1.276s] copying /mnt/BambooCopter/Work/5DofArm/implementation/build/arm_teleop/build/lib/arm_teleop/teleop_node.py -> /mnt/BambooCopter/Work/5DofArm/implementation/install/arm_teleop/lib/python3.10/site-packages/arm_teleop
+[1.278s] byte-compiling /mnt/BambooCopter/Work/5DofArm/implementation/install/arm_teleop/lib/python3.10/site-packages/arm_teleop/teleop_node.py to teleop_node.cpython-310.pyc
+[1.280s] running install_data
+[1.281s] running install_egg_info
+[1.283s] removing '/mnt/BambooCopter/Work/5DofArm/implementation/install/arm_teleop/lib/python3.10/site-packages/arm_teleop-0.0.0-py3.10.egg-info' (and everything under it)
+[1.285s] Copying ../../build/arm_teleop/arm_teleop.egg-info to /mnt/BambooCopter/Work/5DofArm/implementation/install/arm_teleop/lib/python3.10/site-packages/arm_teleop-0.0.0-py3.10.egg-info
+[1.292s] running install_scripts
+[1.317s] Installing teleop_node script to /mnt/BambooCopter/Work/5DofArm/implementation/install/arm_teleop/lib/arm_teleop
+[1.317s] writing list of installed files to '/mnt/BambooCopter/Work/5DofArm/implementation/build/arm_teleop/install.log'
+[1.343s] Invoked command in '/mnt/BambooCopter/Work/5DofArm/implementation/src/arm_teleop' returned '0': DEBUGINFOD_URLS=https://debuginfod.archlinux.org PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/mnt/BambooCopter/Work/5DofArm/implementation/build/arm_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/BambooCopter/Work/5DofArm/implementation/install/arm_teleop/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/arm_teleop build --build-base /mnt/BambooCopter/Work/5DofArm/implementation/build/arm_teleop/build install --record /mnt/BambooCopter/Work/5DofArm/implementation/build/arm_teleop/install.log --single-version-externally-managed install_data

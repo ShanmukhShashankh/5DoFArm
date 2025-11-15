@@ -1,0 +1,21 @@
+[1.102s] Invoking command in '/mnt/BambooCopter/Work/5DofArm/implementation/src/ai_processor': DEBUGINFOD_URLS=https://debuginfod.archlinux.org PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/mnt/BambooCopter/Work/5DofArm/implementation/build/ai_processor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/BambooCopter/Work/5DofArm/implementation/install/ai_processor/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ai_processor build --build-base /mnt/BambooCopter/Work/5DofArm/implementation/build/ai_processor/build install --record /mnt/BambooCopter/Work/5DofArm/implementation/build/ai_processor/install.log --single-version-externally-managed install_data
+[1.344s] running egg_info
+[1.344s] writing ../../build/ai_processor/ai_processor.egg-info/PKG-INFO
+[1.345s] writing dependency_links to ../../build/ai_processor/ai_processor.egg-info/dependency_links.txt
+[1.345s] writing entry points to ../../build/ai_processor/ai_processor.egg-info/entry_points.txt
+[1.345s] writing requirements to ../../build/ai_processor/ai_processor.egg-info/requires.txt
+[1.345s] writing top-level names to ../../build/ai_processor/ai_processor.egg-info/top_level.txt
+[1.347s] reading manifest file '../../build/ai_processor/ai_processor.egg-info/SOURCES.txt'
+[1.350s] writing manifest file '../../build/ai_processor/ai_processor.egg-info/SOURCES.txt'
+[1.350s] running build
+[1.350s] running build_py
+[1.351s] running install
+[1.351s] running install_lib
+[1.354s] running install_data
+[1.355s] running install_egg_info
+[1.357s] removing '/mnt/BambooCopter/Work/5DofArm/implementation/install/ai_processor/lib/python3.10/site-packages/ai_processor-0.0.0-py3.10.egg-info' (and everything under it)
+[1.359s] Copying ../../build/ai_processor/ai_processor.egg-info to /mnt/BambooCopter/Work/5DofArm/implementation/install/ai_processor/lib/python3.10/site-packages/ai_processor-0.0.0-py3.10.egg-info
+[1.364s] running install_scripts
+[1.386s] Installing model_node script to /mnt/BambooCopter/Work/5DofArm/implementation/install/ai_processor/lib/ai_processor
+[1.386s] writing list of installed files to '/mnt/BambooCopter/Work/5DofArm/implementation/build/ai_processor/install.log'
+[1.414s] Invoked command in '/mnt/BambooCopter/Work/5DofArm/implementation/src/ai_processor' returned '0': DEBUGINFOD_URLS=https://debuginfod.archlinux.org PS1=\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/mnt/BambooCopter/Work/5DofArm/implementation/build/ai_processor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/BambooCopter/Work/5DofArm/implementation/install/ai_processor/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ai_processor build --build-base /mnt/BambooCopter/Work/5DofArm/implementation/build/ai_processor/build install --record /mnt/BambooCopter/Work/5DofArm/implementation/build/ai_processor/install.log --single-version-externally-managed install_data

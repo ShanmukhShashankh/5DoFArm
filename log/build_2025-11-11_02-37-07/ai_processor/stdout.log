@@ -1,0 +1,19 @@
+running egg_info
+writing ../../build/ai_processor/ai_processor.egg-info/PKG-INFO
+writing dependency_links to ../../build/ai_processor/ai_processor.egg-info/dependency_links.txt
+writing entry points to ../../build/ai_processor/ai_processor.egg-info/entry_points.txt
+writing requirements to ../../build/ai_processor/ai_processor.egg-info/requires.txt
+writing top-level names to ../../build/ai_processor/ai_processor.egg-info/top_level.txt
+reading manifest file '../../build/ai_processor/ai_processor.egg-info/SOURCES.txt'
+writing manifest file '../../build/ai_processor/ai_processor.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+running install_egg_info
+removing '/mnt/BambooCopter/Work/5DofArm/implementation/install/ai_processor/lib/python3.10/site-packages/ai_processor-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/ai_processor/ai_processor.egg-info to /mnt/BambooCopter/Work/5DofArm/implementation/install/ai_processor/lib/python3.10/site-packages/ai_processor-0.0.0-py3.10.egg-info
+running install_scripts
+Installing model_node script to /mnt/BambooCopter/Work/5DofArm/implementation/install/ai_processor/lib/ai_processor
+writing list of installed files to '/mnt/BambooCopter/Work/5DofArm/implementation/build/ai_processor/install.log'
